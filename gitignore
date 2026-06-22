@@ -1,0 +1,23 @@
+# Data files — too large to commit
+*.h5ad
+*.txt
+*.txt.gz
+*.csv.gz
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Figures are committed — remove this line if you prefer not to
+# figures/
